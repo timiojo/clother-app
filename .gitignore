@@ -1,11 +1,19 @@
-node_modules/
+node_modules
 .next/
+.next-build/
+.next-prev/
+.next-failed-*/
 out/
 .env*
 !.env.example
 drizzle/meta/
 *.log
 *.zip
-*.backup
+*.backup*
 *.backup-before-fix
 .DS_Store
+*.tsbuildinfo
+# cPanel / CloudLinux Node.js app files — ignored so `git clean` never deletes them
+.cl-startup.cjs
+tmp/
+.deploy.lock
